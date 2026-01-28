@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        form {
+            width: 80%;
+            margin: auto;
+            border: 1px solid #999;
+            padding: 15px;
+            text-align: left;
+        }
+        input, select, textarea {
+            margin: 5px 0;
+        }
+        footer {
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Student Registration Form</h2>
+
+<form>
+    <label>Full Name:</label>
+    <input type="text" placeholder="ENTER YOUR FULL NAME"><br><br>
+
+    <label>Email:</label>
+    <input type="email" placeholder="ENTER VALID EMAIL ADD"><br><br>
+
+    <label>Password:</label>
+    <input type="password" placeholder="ENTER PASSWORD"><br><br>
+
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female
+    &nbsp;&nbsp;
+
+    <label>Course:</label>
+    <select>
+        <option>Select course</option>
+        <option>B.Tech</option>
+        <option>BCA</option>
+        <option>MCA</option>
+    </select>
+
+    &nbsp;&nbsp;
+    <input type="text" placeholder="ENTER CONTACT NUMBER"><br><br>
+
+    <label>Address:</label><br>
+    <textarea rows="3" cols="30" placeholder="ENTER YOUR ADDRESS"></textarea><br><br>
+
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear">
+</form>
+
+<footer>
+    <p>&copy; 2025 Student Registration Portal</p>
+</footer>
+
+</body>
+</html>
