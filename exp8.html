@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Product Grid</title>
+
+    <style>
+        /* ----- Basic Page Styling ----- */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* ----- Grid Container ----- */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); /* Desktop: 4 columns */
+            gap: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        /* ----- Product Card ----- */
+        .product-card {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .product-card h3 {
+            margin: 10px 0;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #2e8b57;
+        }
+
+        /* ----- Tablet View ----- */
+        @media (max-width: 1024px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr); /* 2 columns */
+            }
+        }
+
+        /* ----- Mobile View ----- */
+        @media (max-width: 600px) {
+            .product-grid {
+                grid-template-columns: 1fr; /* 1 column */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Responsive Product Grid</h2>
+
+    <div class="product-grid">
+        <div class="product-card">
+            <h3>Product 1</h3>
+            <p>High quality item with great features.</p>
+            <p class="price">₹499</p>
+        </div>
+
+        <div class="product-card">
+            <h3>Product 2</h3>
+            <p>Durable and useful for daily use.</p>
+            <p class="price">₹799</p>
+        </div>
+
+        <div class="product-card">
+            <h3>Product 3</h3>
+            <p>Lightweight and comfortable.</p>
+            <p class="price">₹1299</p>
+        </div>
+
+        <div class="product-card">
+            <h3>Product 4</h3>
+            <p>Trendy design with premium quality.</p>
+            <p class="price">₹999</p>
+        </div>
+    </div>
+
+</body>
+</html>
